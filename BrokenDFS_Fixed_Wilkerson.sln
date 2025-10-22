@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BrokenDFS_Fixed_Wilkerson", "BrokenDFS_Fixed_Wilkerson\BrokenDFS_Fixed_Wilkerson.csproj", "{8AD80A5B-BA3B-43AA-9871-C96CC3EC3064}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8AD80A5B-BA3B-43AA-9871-C96CC3EC3064}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8AD80A5B-BA3B-43AA-9871-C96CC3EC3064}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8AD80A5B-BA3B-43AA-9871-C96CC3EC3064}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8AD80A5B-BA3B-43AA-9871-C96CC3EC3064}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3479D228-436F-4E15-8995-366B6A420D94}
+	EndGlobalSection
+EndGlobal
